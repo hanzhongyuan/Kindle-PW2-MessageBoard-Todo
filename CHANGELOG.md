@@ -1,5 +1,11 @@
 # 更新日志 (Changelog)
 
+## v1.0.1 (2026-12-08)
+
+- 新增 MIT 开源许可证（`LICENSE`）。
+- 新增英文版文档 `README_EN.md`，并在 `README.md` 顶部添加中英切换入口与版本/协议徽章。
+- 同步发布 GitHub Release `v1.0.1` 并配置仓库 Topics 标签。
+
 ## v1.0.0 (2026-12-08)
 
 - 从原综合仓库独立拆分出 Kindle Paperwhite 2 休眠封面留言板与 KOReader Wi-Fi 离线待办项目。
