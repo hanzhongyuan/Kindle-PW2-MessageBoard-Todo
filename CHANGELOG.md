@@ -1,5 +1,9 @@
 # 更新日志 (Changelog)
 
+## v1.0.2 (2026-12-08)
+
+- 新增高清矢量展示图 `assets/preview.svg` 并嵌入中英文 README 顶部。
+
 ## v1.0.1 (2026-12-08)
 
 - 新增 MIT 开源许可证（`LICENSE`）。

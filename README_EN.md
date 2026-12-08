@@ -2,9 +2,11 @@
 
 **English** | [简体中文](README.md)
 
-[![Version](https://img.shields.io/badge/version-v1.0.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0.2-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011%20%2B%20KOReader-lightgrey.svg)](#deliverables)
+
+![Kindle-PW2-MessageBoard-Todo Preview](assets/preview.svg)
 
 Turn a **Kindle Paperwhite 2 (firmware 5.12.2.2)** into a **Wi-Fi updatable e-ink sleep-screen message board** and a **clickable offline KOReader todo list**:
 - **Sleep-Screen Message Board**: Customizable layout (1–30 rows, Windows fonts, 12–120 px, portrait/landscape) pushed over **local Wi-Fi** or **USB storage**, with safe one-click original cover restore.

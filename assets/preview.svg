@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1e1b4b" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="60" y="68" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#1e1b4b">Kindle PW2 MessageBoard &amp; Wi-Fi Todo</text>
+  <text x="60" y="102" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#4c1d95">Local Wi-Fi Cover Push + Clickable KOReader Offline Todo Plugin · Zero Cloud · Tap to Complete</text>
+
+  <!-- Desktop Window -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="140" width="540" height="400" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+    <rect x="60" y="140" width="540" height="40" rx="12" fill="#f5f3ff"/>
+    <text x="82" y="166" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" font-weight="600" fill="#1e1b4b">KindlePaperwhite2MessageBoard.exe</text>
+    <!-- Editor -->
+    <rect x="82" y="198" width="496" height="200" rx="8" fill="#faf5ff" stroke="#ddd6fe"/>
+    <text x="100" y="232" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1e1b4b">购买咖啡豆与滤纸</text>
+    <text x="100" y="266" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1e1b4b">整理本周学习笔记</text>
+    <text x="100" y="300" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1e1b4b">晚上跑步 5 公里</text>
+    <text x="100" y="334" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1e1b4b">给 Kindle 充电</text>
+    <text x="100" y="378" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#6d28d9">待办 4 / 200 项 · 同一 Wi-Fi 下无需插线</text>
+    <!-- IP bar -->
+    <text x="82" y="432" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#4b5563">Kindle IP:</text>
+    <rect x="152" y="412" width="160" height="30" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+    <text x="166" y="432" font-family="Consolas, monospace" font-size="13" fill="#111827">192.168.1.25</text>
+    <!-- Action buttons -->
+    <rect x="82" y="464" width="124" height="38" rx="8" fill="#ede9fe"/>
+    <text x="144" y="488" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#4c1d95">无线发送封面</text>
+    <rect x="220" y="464" width="140" height="38" rx="8" fill="#6d28d9"/>
+    <text x="290" y="488" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Wi-Fi 推送待办</text>
+    <rect x="374" y="464" width="110" height="38" rx="8" fill="#f3f4f6" stroke="#d1d5db"/>
+    <text x="429" y="488" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#374151">USB 发送</text>
+  </g>
+
+  <!-- Wi-Fi Arrow -->
+  <g>
+    <line x1="622" y1="340" x2="778" y2="340" stroke="#6d28d9" stroke-width="3.5" stroke-dasharray="8 6"/>
+    <polygon points="778,332 796,340 778,348" fill="#6d28d9"/>
+    <rect x="646" y="304" width="112" height="26" rx="13" fill="#6d28d9"/>
+    <text x="702" y="321" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Local Wi-Fi</text>
+    <text x="702" y="366" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#5b21b6">No USB Cable</text>
+  </g>
+
+  <!-- Kindle Paperwhite 2 -->
+  <g filter="url(#shadow)">
+    <rect x="816" y="132" width="300" height="420" rx="22" fill="#18181b" stroke="#09090b" stroke-width="3"/>
+    <rect x="844" y="164" width="244" height="328" rx="4" fill="#f8f8f5" stroke="#3f3f46" stroke-width="2"/>
+    <!-- KOReader Todo Header -->
+    <text x="860" y="194" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#111827">离线待办 · KOReader</text>
+    <text x="1044" y="194" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#4b5563">菜单</text>
+    <line x1="860" y1="206" x2="1072" y2="206" stroke="#111827" stroke-width="1.5"/>
+    <!-- Completed Item -->
+    <rect x="862" y="222" width="16" height="16" rx="3" fill="#111827"/>
+    <text x="888" y="236" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#6b7280" text-decoration="line-through">购买咖啡豆与滤纸</text>
+    <line x1="860" y1="252" x2="1072" y2="252" stroke="#e5e7eb"/>
+    <!-- Unchecked Items -->
+    <rect x="862" y="268" width="16" height="16" rx="3" fill="none" stroke="#111827" stroke-width="1.8"/>
+    <text x="888" y="282" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#111827">整理本周学习笔记</text>
+    <line x1="860" y1="298" x2="1072" y2="298" stroke="#e5e7eb"/>
+    <rect x="862" y="314" width="16" height="16" rx="3" fill="none" stroke="#111827" stroke-width="1.8"/>
+    <text x="888" y="328" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#111827">晚上跑步 5 公里</text>
+    <line x1="860" y1="344" x2="1072" y2="344" stroke="#e5e7eb"/>
+    <rect x="862" y="360" width="16" height="16" rx="3" fill="none" stroke="#111827" stroke-width="1.8"/>
+    <text x="888" y="374" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#111827">给 Kindle 充电</text>
+    <line x1="860" y1="390" x2="1072" y2="390" stroke="#e5e7eb"/>
+    <text x="860" y="476" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11" fill="#6b7280">点击条目勾选完成 · 再点撤销 · 离线可用</text>
+    <text x="966" y="528" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" letter-spacing="3" fill="#71717a">kindle</text>
+  </g>
+</svg>

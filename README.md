@@ -2,9 +2,11 @@
 
 **简体中文** | [English](README_EN.md)
 
-[![Version](https://img.shields.io/badge/version-v1.0.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0.2-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011%20%2B%20KOReader-lightgrey.svg)](#核心交付物)
+
+![Kindle-PW2-MessageBoard-Todo 效果示意图](assets/preview.svg)
 
 将 **Kindle Paperwhite 2（5.12.2.2）** 变成支持 **Wi-Fi 直接更新** 的休眠封面留言板与可点击 **KOReader 离线待办清单**：
 - **休眠封面留言板**：支持可调排版（1–30 行、本机字体、12–120 px、纵横方向），可通过 **Wi-Fi 无线发送** 或 **USB 存储盘** 更新静态休眠屏保，并支持一键恢复原封面。
